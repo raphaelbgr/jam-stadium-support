@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title data-en="Import songs - Jam Stadium" data-pt="Importar músicas - Jam Stadium">Import songs - Jam Stadium</title>
+<link rel="stylesheet" href="styles.css">
+<script src="language.js"></script>
+</head>
+<body>
+<main data-language="en" lang="en">
+<header class="brand"><img src="app-icon.png" alt="Jam Stadium"><div><h1>Jam Stadium</h1><p>The rhythm party game where your phones are the band</p></div></header>
+<nav aria-label="Navigation"><a href="index.html">Support</a><a href="privacy.html">Privacy</a><a href="import.html" aria-current="page">Import songs</a></nav>
+<section class="card"><h2>The full guide is on your TV</h2><p>On the Apple TV, open <strong>Songs</strong> or <strong>Settings</strong>, choose <strong>How to import songs</strong> and scan the code. That page has the exact format, a place to drop files, and a ready prompt for an AI agent, already filled in with your TV's address.</p></section><section class="card"><h2>In short</h2><ul><li>Songs are MIDI files (<code>.mid</code>, format 0 or 1, up to 4 MB). The game plays them with its own guitar, bass, drums and keys. MP3 files do not play directly.</li><li>Drums go on channel 10. Guitar, bass and keys are recognised by their General MIDI program.</li><li>Only add music you made, that is free to use, or that you have permission for.</li></ul></section><section class="card"><h2>Your own library link</h2><p>Host the files on any https address with a <code>jam-index.json</code> beside them, then paste its link on the phone, in Songs:</p><pre>{
+  "songs": [
+    { "artist": "My Band", "title": "First Song",
+      "file": "my-band/first-song.mid",
+      "genre": "Rock", "guitarTone": "crunch" }
+  ]
+}</pre><p>A public GitHub repository with one folder per artist also works, without the index.</p></section>
+<footer>Jam Stadium comes with original and public domain songs. It does not provide, sell or link to anyone else's music.<br>Updated December 26, 2026.</footer>
+</main>
+<main data-language="pt" lang="pt-BR">
+<header class="brand"><img src="app-icon.png" alt="Jam Stadium"><div><h1>Jam Stadium</h1><p>O jogo de ritmo em que os celulares são a banda</p></div></header>
+<nav aria-label="Navegação"><a href="index.html">Suporte</a><a href="privacy.html">Privacidade</a><a href="import.html" aria-current="page">Importar músicas</a></nav>
+<section class="card"><h2>O guia completo está na sua TV</h2><p>Na Apple TV, abra <strong>Músicas</strong> ou <strong>Ajustes</strong>, escolha <strong>Como importar músicas</strong> e escaneie o código. A página traz o formato exato, um lugar para soltar os arquivos e um prompt pronto para um agente de IA, já com o endereço da sua TV.</p></section><section class="card"><h2>Resumo</h2><ul><li>As músicas são arquivos MIDI (<code>.mid</code>, formato 0 ou 1, até 4 MB). O jogo toca com a guitarra, o baixo, a bateria e o teclado dele. MP3 não toca direto.</li><li>A bateria vai no canal 10. Guitarra, baixo e teclado são reconhecidos pelo programa General MIDI.</li><li>Adicione só música que você fez, que é livre ou que você tem permissão para usar.</li></ul></section><section class="card"><h2>O link da sua biblioteca</h2><p>Coloque os arquivos em qualquer endereço https com um <code>jam-index.json</code> ao lado e cole o link no celular, em Músicas:</p><pre>{
+  "songs": [
+    { "artist": "My Band", "title": "First Song",
+      "file": "my-band/first-song.mid",
+      "genre": "Rock", "guitarTone": "crunch" }
+  ]
+}</pre><p>Um repositório público do GitHub com uma pasta por artista também funciona, sem o índice.</p></section>
+<footer>O Jam Stadium vem com músicas originais e de domínio público. Ele não fornece, vende nem indica músicas de terceiros.<br>Atualizado em 26 de dezembro de 2026.</footer>
+</main>
+</body>
+</html>
